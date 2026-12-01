@@ -47,7 +47,7 @@ charging-mesh/
 
 ### 1. Projeyi Klonlayın
 ```bash
-git clone <proje-repo-adresi>
+git clone https://github.com/sabrigunes/charging-mesh
 cd charging-mesh
 ```
 
